@@ -33,10 +33,8 @@ A responsive, single-page landing site built with only HTML5 and CSS3 (no JavaSc
 ## Accessibility
 Semantic landmarks, meaningful `alt` text, `aria-label` on the menu toggle and navs, labelled form fields, visible focus styles, reduced-motion support.
 
-## How to run
-1. Download or clone this repository.
-2. Open `index.html` in any modern browser.
-3. Optional GitHub Pages link: _add your link here_
+## Github Page Link
+
 
 ## Folder structure
 ```
@@ -44,6 +42,6 @@ index.html
 style.css
 README.md
 images/
-screenshot-desktop.png   (add yours)
-screenshot-mobile.png    (add yours)
+screenshot-desktop.png   
+screenshot-mobile.png    
 ```
