@@ -43,5 +43,5 @@ style.css
 README.md
 images/
 screenshot-desktop.png   
-screenshot-mobile.png    
+screenshot-mobile.jpeg   
 ```
