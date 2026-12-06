@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learnly - an online learning platform with expert-led courses, flexible pricing and certificates.">
+  <title>Learnly | Online Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img src="images/logo.svg" alt="Learnly logo" width="40" height="40">
+        <span>Learnly</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu"><span></span></label>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#testimonials">Stories</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a class="btn btn-small" href="#contact">Join free</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Learn a skill this month that you can use at work next month.</h1>
+          <p>Short, project-based courses taught by working engineers and designers. Study at your own pace, on any device, and finish with a certificate you can share.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#courses">Browse courses</a>
+            <a class="btn btn-ghost" href="#pricing">See pricing</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>120+</strong> courses</li>
+            <li><strong>45,000</strong> learners</li>
+            <li><strong>4.8/5</strong> average rating</li>
+          </ul>
+        </div>
+        <img class="hero-img" src="images/hero.svg" alt="Illustration of a student watching a lesson on a laptop with progress bars and a certificate badge" width="520" height="440">
+      </div>
+    </section>
+
+    <!-- ===== COURSES (CSS Grid) ===== -->
+    <section class="section" id="courses" aria-labelledby="courses-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="courses-title">Popular courses</h2>
+          <p>Pick a track and start with a free first lesson.</p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Course categories (visual only)">
+          <button type="button" class="chip is-active">All</button>
+          <button type="button" class="chip">Development</button>
+          <button type="button" class="chip">Data</button>
+          <button type="button" class="chip">Design</button>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <img src="images/course-web.svg" alt="Web development course illustration with code brackets" loading="lazy" width="400" height="220">
+            <div class="card-body">
+              <p class="tag">Development</p>
+              <h3>Responsive Web Development</h3>
+              <p>Build real sites with HTML5, CSS3, Flexbox and Grid.</p>
+              <ul class="meta"><li>8 weeks</li><li>Beginner</li><li>4.9 rating</li></ul>
+              <a class="btn btn-small" href="#contact">Enroll now</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-python.svg" alt="Python course illustration with curly braces" loading="lazy" width="400" height="220">
+            <div class="card-body">
+              <p class="tag">Development</p>
+              <h3>Python for Everyone</h3>
+              <p>From variables to OOP, with a CSV-based capstone project.</p>
+              <ul class="meta"><li>6 weeks</li><li>Beginner</li><li>4.8 rating</li></ul>
+              <a class="btn btn-small" href="#contact">Enroll now</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-data.svg" alt="Data analysis course illustration with bar chart symbols" loading="lazy" width="400" height="220">
+            <div class="card-body">
+              <p class="tag">Data</p>
+              <h3>Data Analysis with Pandas</h3>
+              <p>Clean, explore and chart real datasets step by step.</p>
+              <ul class="meta"><li>5 weeks</li><li>Intermediate</li><li>4.7 rating</li></ul>
+              <a class="btn btn-small" href="#contact">Enroll now</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-design.svg" alt="UI design course illustration with a half-filled circle" loading="lazy" width="400" height="220">
+            <div class="card-body">
+              <p class="tag">Design</p>
+              <h3>UI Design Fundamentals</h3>
+              <p>Layout, colour, type and spacing for clean interfaces.</p>
+              <ul class="meta"><li>4 weeks</li><li>Beginner</li><li>4.8 rating</li></ul>
+              <a class="btn btn-small" href="#contact">Enroll now</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-cloud.svg" alt="Cloud computing course illustration with a cloud symbol" loading="lazy" width="400" height="220">
+            <div class="card-body">
+              <p class="tag">Development</p>
+              <h3>Linux and Cloud Basics</h3>
+              <p>Shell scripting, Git and deploying your first project.</p>
+              <ul class="meta"><li>6 weeks</li><li>Intermediate</li><li>4.7 rating</li></ul>
+              <a class="btn btn-small" href="#contact">Enroll now</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-ai.svg" alt="Machine learning course illustration with the letters AI" loading="lazy" width="400" height="220">
+            <div class="card-body">
+              <p class="tag">Data</p>
+              <h3>Intro to Machine Learning</h3>
+              <p>Train and evaluate your first models with Python.</p>
+              <ul class="meta"><li>7 weeks</li><li>Intermediate</li><li>4.9 rating</li></ul>
+              <a class="btn btn-small" href="#contact">Enroll now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS (list + aside) ===== -->
+    <section class="section section-tint" id="how" aria-labelledby="how-title">
+      <div class="container split">
+        <div>
+          <h2 id="how-title">How learning works here</h2>
+          <ol class="steps">
+            <li><h3>Pick a course</h3><p>Preview the syllabus and try the first lesson free.</p></li>
+            <li><h3>Learn by building</h3><p>Every module ends with a small project you keep.</p></li>
+            <li><h3>Get feedback</h3><p>Mentors review your work within two working days.</p></li>
+            <li><h3>Earn your certificate</h3><p>Finish the capstone and add the credential to your profile.</p></li>
+          </ol>
+        </div>
+        <aside class="note" aria-label="Student offer">
+          <h3>Student offer</h3>
+          <p>Use your college email and get 30% off any paid plan for your first year.</p>
+          <a class="btn" href="#contact">Claim offer</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section" id="testimonials" aria-labelledby="stories-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="stories-title">What learners say</h2>
+        </header>
+        <div class="quote-grid">
+          <figure class="quote">
+            <blockquote><p>I built my first portfolio site in two weeks. The project reviews made the difference.</p></blockquote>
+            <figcaption><img src="images/student-1.svg" alt="Avatar of Aarav S." width="48" height="48"><span><strong>Aarav S.</strong><br>B.Tech student</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>Short lessons fit between my classes. I finished Python in six weeks and landed an internship.</p></blockquote>
+            <figcaption><img src="images/student-2.svg" alt="Avatar of Priya M." width="48" height="48"><span><strong>Priya M.</strong><br>BCA student</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>Clear explanations and real datasets. The certificate helped my resume stand out.</p></blockquote>
+            <figcaption><img src="images/student-3.svg" alt="Avatar of Rohan K." width="48" height="48"><span><strong>Rohan K.</strong><br>Junior analyst</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section class="section section-tint" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="pricing-title">Simple pricing</h2>
+          <p>Start free. Upgrade when you want mentor feedback and certificates.</p>
+        </header>
+        <div class="pricing-grid">
+          <article class="plan">
+            <h3>Free</h3>
+            <p class="price">₹0<span>/month</span></p>
+            <ul>
+              <li>First lesson of every course</li>
+              <li>Community forum</li>
+              <li>Progress tracking</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact">Start free</a>
+          </article>
+          <article class="plan plan-featured">
+            <p class="badge">Most chosen</p>
+            <h3>Pro</h3>
+            <p class="price">₹499<span>/month</span></p>
+            <ul>
+              <li>All 120+ courses</li>
+              <li>Mentor project reviews</li>
+              <li>Certificates of completion</li>
+              <li>Downloadable notes</li>
+            </ul>
+            <a class="btn" href="#contact">Get Pro</a>
+          </article>
+          <article class="plan">
+            <h3>Team</h3>
+            <p class="price">₹1,999<span>/month</span></p>
+            <ul>
+              <li>Up to 10 learners</li>
+              <li>Admin dashboard</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact">Contact us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ (accordion, no JS) ===== -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container narrow">
+        <h2 id="faq-title">Questions, answered</h2>
+        <details>
+          <summary>Do I need any experience?</summary>
+          <p>No. Beginner courses start from zero and tell you what to install.</p>
+        </details>
+        <details>
+          <summary>Can I cancel any time?</summary>
+          <p>Yes. Cancel from your account page and keep access until the month ends.</p>
+        </details>
+        <details>
+          <summary>Are the certificates recognised?</summary>
+          <p>Each certificate has a verification link you can add to your resume or LinkedIn.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT FORM ===== -->
+    <section class="section section-tint" id="contact" aria-labelledby="contact-title">
+      <div class="container split">
+        <div>
+          <h2 id="contact-title">Create your free account</h2>
+          <p>Tell us what you want to learn and we will suggest a starting course.</p>
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:hello@learnly.example">hello@learnly.example</a></li>
+            <li>Phone: <a href="tel:+911234567890">+91 12345 67890</a></li>
+            <li>Support hours: Mon–Sat, 9 am–6 pm</li>
+          </ul>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Ananya Sharma" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@college.edu" required>
+          </div>
+          <div class="field">
+            <label for="interest">I want to learn</label>
+            <select id="interest" name="interest" required>
+              <option value="">Choose a topic</option>
+              <option>Web development</option>
+              <option>Python</option>
+              <option>Data analysis</option>
+              <option>UI design</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Anything we should know?"></textarea>
+          </div>
+          <div class="field check">
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">I agree to receive course updates by email.</label>
+          </div>
+          <button type="submit" class="btn">Create account</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Learnly</p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="social">
+        <li><a href="https://github.com/" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a></li>
+        <li><a href="https://linkedin.com/" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a></li>
+        <li><a href="https://youtube.com/" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a></li>
+      </ul>
+    </div>
+    <p class="copyright">&copy; 2026 Learnly. Built for Web Dev I, Lab Assignment 5.</p>
+  </footer>
+</body>
+</html>
